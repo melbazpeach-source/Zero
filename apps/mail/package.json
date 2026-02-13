@@ -54,7 +54,7 @@
     "@trpc/tanstack-react-query": "catalog:",
     "@zero/server": "workspace:*",
     "accept-language-parser": "^1.5.0",
-    "agents": "0.0.93",
+    "agents": "0.3.10",
     "ai": "^4.3.9",
     "autumn-js": "catalog:",
     "babel-plugin-react-compiler": "19.1.0-rc.2",
