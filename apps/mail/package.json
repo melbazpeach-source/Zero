@@ -54,7 +54,7 @@
     "@trpc/tanstack-react-query": "catalog:",
     "@zero/server": "workspace:*",
     "accept-language-parser": "^1.5.0",
-    "agents": "0.0.93",
+    "agents": "0.3.10",
     "ai": "^4.3.9",
     "autumn-js": "catalog:",
     "babel-plugin-react-compiler": "19.1.0-rc.2",
@@ -67,7 +67,7 @@
     "date-fns": "4.1.0",
     "date-fns-tz": "^3.2.0",
     "dedent": "^1.5.3",
-    "dompurify": "^3.2.5",
+    "dompurify": "^3.4.0",
     "email-addresses": "5.0.0",
     "eslint-plugin-react-hooks": "6.0.0-rc.1",
     "idb-keyval": "^6.2.1",
@@ -139,7 +139,7 @@
     "tailwind-scrollbar": "4.0.2",
     "tailwindcss": "4.1.11",
     "typescript": "catalog:",
-    "vite": "^6.3.5",
+    "vite": "^6.4.2",
     "vite-tsconfig-paths": "^5.1.4",
     "wrangler": "catalog:"
   }
